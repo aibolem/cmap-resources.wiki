@@ -1,6 +1,8 @@
 [Welcome to the mbrola-voices wiki!
 ](https://github.com/aibolem/mbrola-voices/wiki/Home)
 
+# e-books, pdf-tts, lokalt:  E:\WEBB_OFFLINE\webreadaloud
+
 https://www.cross-plus-a.com/balabolka.htm
 
 mbrola_uRI
