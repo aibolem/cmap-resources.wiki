@@ -1,5 +1,6 @@
-[Welcome to the cmap-resources wiki!
-](https://github.com/aibolem/cmap-resources/wiki/Home)
+[Welcome to the cmap-resources wiki!](https://github.com/aibolem/cmap-resources/wiki/Home)
+
+# e-books, pdf-tts, lokalt:  E:\WEBB_OFFLINE\webreadaloud
 
 
 https://github.com/aibolem/cmap-resources/releases/tag/20231115
